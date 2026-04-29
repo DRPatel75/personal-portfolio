@@ -61,7 +61,7 @@ const Projects = () => {
       subtitle: "Personal Finance Tracker",
       description: "A full-stack finance tracking web application featuring income and expense tracking, an intuitive dashboard, and real-time balance calculations.",
       tech: ["React", "Node.js", "Express", "MongoDB", "Chart.js"],
-      github: "https://github.com/DRPatel75/fin-tracking", // Replace with real link
+      github: "https://github.com/DRPatel75/fin-tracking",
       demo: "https://github.com/DRPatel75/fin-tracking"
     },
     {
@@ -69,8 +69,8 @@ const Projects = () => {
       subtitle: "Personal Portfolio Website",
       description: "A fully responsive, modern portfolio website showcasing my skills, projects, and professional journey with smooth animations and glassmorphism UI.",
       tech: ["React", "Tailwind CSS", "Framer Motion", "Vite"],
-      github: "https://github.com/DRPatel75/", // Replace with real link
-      demo: "https://github.com/DRPatel75/"
+      github: "https://github.com/DRPatel75/personal-portfolio",
+      demo: "https://divyakumar-portfolio.netlify.app/"
     }
   ];
 
